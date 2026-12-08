@@ -713,7 +713,7 @@ potential_skill_name12	จอมทำลายฐาน
 potential_skill_name13	คริติคอล
 potential_skill_name14	นักฆ่าซอมบี้
 potential_skill_name15	นักทะลวงบาเรีย
-potential_skill_name16	เงินเพิ่มขึ้น
+potential_skill_name16	เงินเพิ่ม
 potential_skill_name17	คลื่นโจมตี
 potential_skill_name18	ทนต่ออ่อนแอ
 potential_skill_name19	ทนต่อการหยุดการเคลื่อนไหว
@@ -1610,7 +1610,7 @@ picBook_getNewCharacter	<flash>คุณปลดล็อก "${charaName}"!</f
 scheme_item_param_114	/nyankoranger_momo_charaget.html
 scheme_popup_114	<flash>คุณปลดล็อกยูนิตพิเศษ "%@"!</flash>
 scheme_popup_114_option_get	คุณได้รับรางวัลนี้แล้ว<br>โปรดดูเมนูอัปเกรด
-slot_SNS_007	ฉันชนะอาหารแมว %d กระป๋องจากสล็อตแมวป่า II!<br><br>#TheBattleCats #13ปีBattleCats #สล็อตแมวป่าII
+slot_SNS_007	ฉันชนะอาหารแมว %d กระป๋องจากสล็อตแมวป่า II!<br><br>#TheBattleCats #13.5ปีBattleCats #สล็อตแมวป่าII
 SpecialRuleExplanation015	【ศึกใหญ่】<br>ราคาอูเบอร์แรร์เพิ่มสองเท่า แต่<br>ใช้งานได้สามตัวพร้อมกัน
 SpecialRuleName015	ศึกใหญ่
 talk_010_push	ข้อสอบเรนเจอร์แมวเหมียวดำเนินต่อไป!
@@ -1647,7 +1647,7 @@ mission_receive_item_money	<color=255,255,0>รางวัล: ${itemName} ${it
 slot_explanation	กระบวนทัพที่ใช้ในการคว้าชัยชนะในด่านระดับ 4<br>จะถูกบันทึกแยกต่างหากจากกระบวนทัพอื่นที่บันทึกไว้<br>หากเคยผ่านด่านระดับ 4 มาแล้ว<br>คุณสามารถใช้กระบวนทัพที่บันทึกไว้ได้อีกครั้ง
 SpecialRuleExplanation017	【ลดครึ่ง: ซูเปอร์แรร์】<br>ค่าใช้งานของยูนิตซูเปอร์แรร์ลดลงครึ่งหนึ่ง<br>โดยสามารถใช้งานได้ครั้งละสองยูนิต
 SpecialRuleName017	ลดครึ่ง: ซูเปอร์แรร์
-SpecialRuleReset001	
+SpecialRuleReset001	<color=255,255,0>รีเซ็ตกองทุนแล้ว!</color><br>กองทุนที่คุณใช้เพื่อวางกำลังตัวละคร<br>ถูกรีเซ็ตแล้ว
 stageskip_message_10	เคลียร์หอคอยทอง ${stageName1}!<br>ครั้งหน้า รีสตาร์ทได้เลยจาก <flash>${stageName2}</flash>!
 battle_tutorial_0	สะสมเงินของคุณเพื่อวางกำลังยูนิตแมว<br>แล้วไปบุกทำลายฐานทัพศัตรู!
 battle_tutorial_1	แตะไอคอนที่มุมขวาบนเพื่อเร่งความเร็วการต่อสู้!<br>แตะอีกครั้งเพื่อกลับสู่ความเร็วปกติ
@@ -1733,3 +1733,219 @@ treasure_tutorial1	<flash>ของขวัญจากแมว:</flash><br>�
 treasure_tutorial2	การเก็บสมบัติจากญี่ปุ่น<br>จะเปิดใช้เอฟเฟกต์เครื่องดื่มชูกำลัง<br>ซึ่งเพิ่มการผลิตเงิน!
 treasure_tutorial3	ลองคว้าสมบัติจากญี่ปุ่นมาสิ!
 unlock_popup_message_161	<flash>ปลดล็อกเกจสมบัติแล้ว!</flash><br>การันตีดร็อปสมบัติระดับดีเลิศ<br>ในตอนที่เกจเต็ม!
+Invitefriends_message1	เล่น The Battle Cats ด้วยรหัสเชิญ "%@"!\nคุณจะได้รับรางวัลเด็ดในขณะคืบหน้า!\nดาวน์โหลดที่นี่: [https://thebattlecats-en.go.link/f04pA]
+Invitefriends_message2	%d วันที่ 
+Point_release_popup_002	
+PointReward03	
+PointReward04	
+PointRewardWeb05	
+PointRewardWeb06	
+PointRuleExplanation003	
+PointRuleExplanation004	
+PointRuleExplanation005	
+PointRuleExplanation006	
+PointRuleExplanation007	
+PointRuleHeadline004	
+PointRuleHeadline005	
+PointRuleHeadline006	
+PointRuleHeadline007	
+PointRuleHeadline008	
+PointRulePageHeadline002	
+potential_skill_name1000	ราคาลดลง
+potential_skill_name1001	เพิ่มเอฟเฟกต์แข็งแกร่ง
+potential_skill_name1002	เพิ่มดาเมจมหาศาล
+potential_skill_name1003	เพิ่มเอฟเฟกต์ทนทาน
+potential_skill_name1004	เพิ่มเอฟเฟกต์กระแทกกลับ
+potential_skill_name1005	เพิ่มเอฟเฟกต์ชะลอ
+potential_skill_name1006	เพิ่มเอฟเฟกต์แช่แข็ง
+potential_skill_name1007	เพิ่มเอฟเฟกต์ลดทอน
+potential_skill_name1008	เบอร์เซอร์เกอร์
+potential_skill_name1009	วางกำลังสองเท่า
+potential_skill_name1010	ดาเมจบ้าคลั่ง
+potential_skill_name1011	อึดบ้าคลั่ง
+potential_skill_name1012	ราคาลดลง
+potential_skill_name1013	เร่งความเร็วฟื้นฟู
+potential_skill_name73	คอมโบแมว
+Roguelike_error1	
+Roguelike_error2	
+Roguelike_FirstFormation_popup1	
+Roguelike_FirstFormation_popup2	
+Roguelike_FirstFormation_popup3	
+Roguelike_slot_name1	
+Roguelike_slot_name2	
+Roguelike_StageSelectText_001	
+Roguelike_StageSelectText_002	
+Roguelike_TutorialText_001	
+Roguelike_TutorialText_002	
+Roguelike_TutorialText_003	
+Roguelike_TutorialText_004	
+Roguelike_TutorialText_005	
+Roguelike_TutorialText_006	
+Roguelike_TutorialText_007	
+RoguelikeBonusAllowDuplicates_false	
+RoguelikeBonusAllowDuplicates_true	
+RoguelikeBonusAnnotation_001	
+RoguelikeBonusAnnotation_002	
+RoguelikeBonusAnnotation_003	
+RoguelikeBonusAnnotation_004	
+RoguelikeBonusBuffExplanation_00000	
+RoguelikeBonusBuffExplanation_00001	
+RoguelikeBonusBuffExplanation_00100	
+RoguelikeBonusBuffExplanation_00200	
+RoguelikeBonusBuffExplanation_00300	
+RoguelikeBonusBuffExplanation_00400	
+RoguelikeBonusBuffExplanation_00500	
+RoguelikeBonusBuffExplanation_00600	
+RoguelikeBonusBuffExplanation_00700	
+RoguelikeBonusBuffExplanation_10000	
+RoguelikeBonusBuffExplanation_10001	
+RoguelikeBonusBuffExplanation_10002	
+RoguelikeBonusBuffExplanation_10003	
+RoguelikeBonusBuffExplanation_10004	
+RoguelikeBonusBuffExplanation_10005	
+RoguelikeBonusBuffExplanation_10100	
+RoguelikeBonusBuffExplanation_10101	
+RoguelikeBonusBuffExplanation_10102	
+RoguelikeBonusBuffExplanation_10103	
+RoguelikeBonusBuffExplanation_10104	
+RoguelikeBonusBuffExplanation_10105	
+RoguelikeBonusBuffExplanation_10200	
+RoguelikeBonusBuffExplanation_10201	
+RoguelikeBonusBuffExplanation_10202	
+RoguelikeBonusBuffExplanation_10203	
+RoguelikeBonusBuffExplanation_10204	
+RoguelikeBonusBuffExplanation_10205	
+RoguelikeBonusBuffExplanation_10300	
+RoguelikeBonusBuffExplanation_10301	
+RoguelikeBonusBuffExplanation_10302	
+RoguelikeBonusBuffExplanation_10303	
+RoguelikeBonusBuffExplanation_10304	
+RoguelikeBonusBuffExplanation_10305	
+RoguelikeBonusBuffExplanation_10400	
+RoguelikeBonusBuffExplanation_10401	
+RoguelikeBonusBuffExplanation_10402	
+RoguelikeBonusBuffExplanation_10403	
+RoguelikeBonusBuffExplanation_10404	
+RoguelikeBonusBuffExplanation_10405	
+RoguelikeBonusBuffExplanation_10500	
+RoguelikeBonusBuffExplanation_10501	
+RoguelikeBonusBuffExplanation_10502	
+RoguelikeBonusBuffExplanation_10503	
+RoguelikeBonusBuffExplanation_10504	
+RoguelikeBonusBuffExplanation_10505	
+RoguelikeBonusBuffExplanation_10600	
+RoguelikeBonusBuffExplanation_10601	
+RoguelikeBonusBuffExplanation_10602	
+RoguelikeBonusBuffExplanation_10603	
+RoguelikeBonusBuffExplanation_10604	
+RoguelikeBonusBuffExplanation_10605	
+RoguelikeBonusBuffExplanation_10700	
+RoguelikeBonusBuffExplanation_10701	
+RoguelikeBonusBuffExplanation_10702	
+RoguelikeBonusBuffExplanation_10703	
+RoguelikeBonusBuffExplanation_10704	
+RoguelikeBonusBuffExplanation_10705	
+RoguelikeBonusBuffExplanation_20000	
+RoguelikeBonusBuffExplanation_20001	
+RoguelikeBonusBuffExplanation_20002	
+RoguelikeBonusBuffExplanation_20100	
+RoguelikeBonusBuffExplanation_20101	
+RoguelikeBonusBuffExplanation_20102	
+RoguelikeBonusBuffExplanation_20200	
+RoguelikeBonusBuffExplanation_20201	
+RoguelikeBonusBuffExplanation_20202	
+RoguelikeBonusBuffExplanation_20300	
+RoguelikeBonusBuffExplanation_20301	
+RoguelikeBonusBuffExplanation_20302	
+RoguelikeBonusBuffExplanation_20400	
+RoguelikeBonusBuffExplanation_20401	
+RoguelikeBonusBuffExplanation_20402	
+RoguelikeBonusBuffExplanation_20500	
+RoguelikeBonusBuffExplanation_20501	
+RoguelikeBonusBuffExplanation_20502	
+RoguelikeBonusBuffExplanation_30000	
+RoguelikeBonusBuffExplanation_30001	
+RoguelikeBonusBuffExplanation_30002	
+RoguelikeBonusBuffExplanation_30003	
+RoguelikeBonusBuffExplanation_30004	
+RoguelikeBonusBuffExplanation_30005	
+RoguelikeBonusBuffExplanation_40000	
+RoguelikeBonusBuffExplanation_40001	
+RoguelikeBonusBuffExplanation_40002	
+RoguelikeBonusBuffExplanation_40003	
+RoguelikeBonusBuffExplanation_40004	
+RoguelikeBonusBuffExplanation_40005	
+RoguelikeBonusBuffExplanation_50000	
+RoguelikeBonusBuffExplanation_50001	
+RoguelikeBonusBuffExplanation_50002	
+RoguelikeBonusBuffExplanation_50003	
+RoguelikeBonusBuffExplanation_50004	
+RoguelikeBonusBuffExplanation_50005	
+RoguelikeBonusBuffExplanation_60000	
+RoguelikeBonusBuffExplanation_60001	
+RoguelikeBonusBuffExplanation_60002	
+RoguelikeBonusBuffExplanation_60003	
+RoguelikeBonusBuffExplanation_60004	
+RoguelikeBonusBuffExplanation_60005	
+RoguelikeBonusBuffName_000	
+RoguelikeBonusBuffName_001	
+RoguelikeBonusBuffName_002	
+RoguelikeBonusBuffName_003	
+RoguelikeBonusBuffName_004	
+RoguelikeBonusBuffName_005	
+RoguelikeBonusBuffName_006	
+RoguelikeBonusBuffName_007	
+RoguelikeBonusBuffName_100	
+RoguelikeBonusBuffName_101	
+RoguelikeBonusBuffName_102	
+RoguelikeBonusBuffName_103	
+RoguelikeBonusBuffName_104	
+RoguelikeBonusBuffName_105	
+RoguelikeBonusBuffName_106	
+RoguelikeBonusBuffName_107	
+RoguelikeBonusBuffName_200	
+RoguelikeBonusBuffName_201	
+RoguelikeBonusBuffName_202	
+RoguelikeBonusBuffName_203	
+RoguelikeBonusBuffName_204	
+RoguelikeBonusBuffName_205	
+RoguelikeBonusBuffName_300	
+RoguelikeBonusBuffName_400	
+RoguelikeBonusBuffName_500	
+RoguelikeBonusBuffName_600	
+RoguelikeBonusEffectAbility_1000	
+RoguelikeBonusEffectAbility_1001	
+RoguelikeBonusEffectAbility_1002	
+RoguelikeBonusEffectAbility_1003	
+RoguelikeBonusEffectAbility_1004	
+RoguelikeBonusEffectAbility_1005	
+RoguelikeBonusEffectAbility_1006	
+RoguelikeBonusEffectAbility_1007	
+RoguelikeBonusEffectAbility_1008	
+RoguelikeBonusEffectAbility_1009	
+RoguelikeBonusEffectAbility_1010	
+RoguelikeBonusEffectAbility_1011	
+RoguelikeBonusEffectAbility_1012	
+RoguelikeBonusEffectAbility_1013	
+RoguelikeBonusPopup_001	
+RoguelikeBonusPopup_002	
+RoguelikeBonusPopup_003	
+RoguelikeBonusPopup_004	
+RoguelikeBonusPopup_005	
+RoguelikeBonusPopup_006	
+RoguelikeBonusPopup_007	
+RoguelikeBonusPopup_008	
+RoguelikeBonusPopup_009	
+RoguelikeBonusTarget_Buff	
+RoguelikeBonusTarget_Chara	
+sending_error1	การเชื่อมต่อล้มเหลว\nไม่สามารถเชื่อมต่อกับเครือข่ายได้
+sending_error2	การเชื่อมต่อล้มเหลว\nรหัสเชิญที่กรอกไม่ถูกต้อง
+sending_error3	การเชื่อมต่อล้มเหลว\nรหัสเชิญนี้เกินขีดจำกัด\nการใช้งานแล้ว
+sending_error4	การเชื่อมต่อล้มเหลว\nช่วงเวลาที่ใช้รหัสนี้ได้จบลงแล้ว
+sending_error5	การเชื่อมต่อล้มเหลว
+sending_error6	การเชื่อมต่อล้มเหลว\nคุณไม่สามารถใส่รหัสเชิญของตัวเองได้
+sending_error7	การเชื่อมต่อล้มเหลว\nอีเวนต์เชิญที่เกี่ยวข้องได้จบลงแล้ว\nรหัสนี้ไม่สามารถใช้ได้แล้ว
+slot_SNS_008	
+SpecialRuleExplanation023	[ซิงโครไนซ์ +1]<br>คูลดาวน์การวางกำลังของยูนิตพันธมิตรทั้งหมดจะมีอัตราเดียวกัน<br>นอกจากนี้ การวางกำลังแต่ละครั้งจะส่งสองยูนิตลงในการต่อสู้!
+SpecialRuleName023	ซิงโครไนซ์ +1
+unlock_popup_message_162	<flash>ปลดล็อกเชิญเพื่อนแล้ว!</flash><br>* ไปที่เมนูการตั้งค่าจาก<br>หน้าจอแรกเพื่อทราบเพิ่มเติม!

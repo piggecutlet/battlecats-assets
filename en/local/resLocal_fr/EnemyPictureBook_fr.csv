@@ -3,7 +3,7 @@
 %s|Des petits bonhommes qui aiment la bagarre.|Ils se sont rencontrés sur Internet.|Étonnamment,|ils sont tous pleins aux as.
 %s|Ce dangereux hippo a foi en|sa résistance et en sa puissance.|Il (elle ?) possède une compétence d’attaque multiple.|On ignore si c’est un mâle ou une femelle.
 %s|Adore aller faire des UV,|ce qui explique son teint.|Elle est née dans une ferme biologique en plein air.|Le savais-tu ? Les porcs aiment la propreté !
-%s|Adore les films de kung-fu|et aimerait percer à Hollywood.|A appris le kung-fu en autodidacte.|
+%s|Adore les films de kung-fu|et a même ouvert sa propre école.|A appris le kung-fu en autodidacte.|
 %s|Sa mine patibulaire lui a valu|d’être renvoyé du zoo.|N’ayant ni diplômes ni travail,|il s’est tourné vers l’alcool et les jeux d’argent.
 %s|Un nom bébête. Un style bébête...|A un complexe d’infériorité dont il essaie|de se débarrasser en suivant|des cours de théâtre.
 %s|A quitté la tranquillité du littoral|pour l’effervescence de la ville.|Pour attirer l’attention, il s’est|peint en rouge.
@@ -14,7 +14,7 @@
 %s|Sauvé par Dundee !|Amateur de cours par correspondance.|Il a obtenu plusieurs qualifications, notamment|une certification en Traitement de texte niveau 2.
 %s|A quitté une grande entreprise.|Maintenant, il en gère pas moins de 4 !|Aspire à devenir maire, un de ces jours.|
 %s|Parle un dialecte francophone ancien (?).|Ça ressemble au français, mais ce qu’il raconte|est quasi incompréhensible.|Il travaille à l’école française près de la gare.
-%s|Permis de tuer.|La crise économique mondiale ne joue pas en sa faveur,|cela dit. Cf sa carte de visite.|Il demande un million par tête, maintenant !
+%s|Permis de tuer.|La crise économique mondiale ne joue pas en sa faveur,|cela dit. (Cf. sa carte de visite.)|Il demande un million par tête, maintenant !
 %s|Timide maladif.|Chante à ses heures perdues, mais toujours|en cachette.|Ça compte, le miroir ? Adepte du karaoké en solitaire.
 %s|À force de faire des régimes, son corps a disparu.|Personne ne sait pourquoi il flotte.|Personne, vraiment ?|(N’essaie pas ça chez toi !)
 %s|仮1|仮2|仮3|仮4
@@ -785,6 +785,14 @@
 %s
 %s
 %s|Est tombé dans les Royaumes Akus via une brèche|de l'espace-temps, absorbant une pierre infernale.|S'est bâti une immense fortune avec la tactique de vente|des démons : geler les clients réticents et forcer la vente !
+%s
+%s
+%s
+%s
+%s
+%s|Nièce fougueuse du Cyclone parfait. Sa rébellion|d’adolescente se manifeste par un déluge de|remarques cinglantes. Mais au cœur de cette tempête|se trouve tout de même une jeune fille rayonnante.
+%s
+%s
 %s
 %s
 %s

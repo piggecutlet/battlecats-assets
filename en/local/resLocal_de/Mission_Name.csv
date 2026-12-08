@@ -801,9 +801,9 @@
 9378|Clear stages from "Merc Storia Collab"<br>%d times! (Any collab stage) (%d of %d)
 9379|Schließe Ebene 40 des Höllischen Turms ab.<br>* Belohnung kann nur einmal eingefordert werden.|Höllischer-Turm-Missionen den Spezialmissionen hinzugefügt.
 54|Schließe „XP-Goldgrube“ ab! Meistere die Mission,<br>indem du alle Level in „XP-Goldgrube“ abschließt.|XP-Goldgrube-Missionen zu den Hauptmissionen hinzugefügt!
-9380|(River City Cat Clash) ①: Schließe %d River City Cat Clash-<br>Kollaborationslevel ab. Alle Kollaborationslevel zählen. (%d von %d)
-9381|(River City Cat Clash) ②: Schließe %d River City Cat Clash-<br>Kollaborationslevel ab. Alle Kollaborationslevel zählen. (%d von %d)
-9382|(River City Cat Clash) ②: Schließe %d River City Cat Clash-<br>Kollaborationslevel ab. Alle Kollaborationslevel zählen. (%d von %d)
+9380|(River City Cat Clash) ①: Schließe die %d River City Cat Clash-<br>Kollaborationslevel ab. Alle Kollaborationslevel zählen. (%d von %d)
+9381|(River City Cat Clash) ②: Schließe die %d River City Cat Clash-<br>Kollaborationslevel ab. Alle Kollaborationslevel zählen. (%d von %d)
+9382|(River City Cat Clash) ③: Schließe die %d River City Cat Clash-<br>Kollaborationslevel ab. Alle Kollaborationslevel zählen. (%d von %d)
 9383|(River City Cat Clash) ⑤: Schließe „River City Three-Leg Race“<br>%d-mal mit nur 2 seltenen Katzen ab.|Finde die limitierten „River City Cat Clash“-<br>Herausforderungen in den Spezialmissionen!
 9384|(River City Cat Clash) ⑥: Schließe „River City Three-Leg Race“<br>%d-mal mit nur 2 Sonderkatzen ab.
 9385|Clear stages from "Street Fighter V CE Collab"<br>%d times! (Any collab stage) (%d of %d)|Check the Special Missions to access<br>limited "Street Fighter V CE" challenges!
@@ -1236,3 +1236,59 @@
 9789||
 9790|
 9791|
+9802|Freunde-Einladungs-Mission: Schließe %d Level ab.<br>Abschlüsse aller Level zählen! (%d/%d)|Exklusiv für alle, die Einladungscodes nutzen!<br>Neue Freunde-Einladungs-Missionen hinzugefügt!
+9792|Freunde-Einladungs-Mission: Schließe %d Level ab.<br>Abschlüsse aller Level zählen! (%d/%d)
+9793|
+9794|
+9795||
+9796|
+9797||
+9798|
+9799||
+9800|
+9801||
+9803|
+9804|
+9805|
+9806|
+9807|
+9808|
+9809|
+9810|
+9811|
+9812|13,5-Geheimmissionen:<br>Schließe 13,5-Prioritätsmission ① bis ③ ab!
+9813|13,5-Geheimmission: Rekrutiere 5 Nyanko-Ranger!<br>* Im Turm der Versuchung erhaltene Ranger zählen nicht.
+9814|13,5-Prioritätsmission ①: Schalte die Schalkatze frei!<br>* Hinweise dazu, wie das geht, findest du im Spiel!|„13,5-Prioritätsmission ①“ wurde<br>den Spezialmissionen hinzugefügt!
+9815|13,5-Prioritätsmission ①: Schließe „Dringender Einsatz!“ %d-mal ab!<br>* Erscheint in abgesch. Leveln in „Ep. 1: Helden der Gerechtigkeit!“
+9816|13,5-Prioritätsmission ②: Schalte die Fedora-Katze frei!<br>* Hinweise dazu, wie das geht, findest du im Spiel!|„13,5-Prioritätsmission ②“ wurde<br>den Spezialmissionen hinzugefügt!
+9817|13,5-Prioritätsmission ②:<br>Schließe „Ep. 2: Das Antlitz des Bösen“ %d-mal ab!
+9818|13,5-Prioritätsmission ③:<br>Schließe „Ep. 3: Die dunkle Dame“ %d-mal ab!|„13,5-Prioritätsmission ③“ wurde<br>den Spezialmissionen hinzugefügt!
+9819|13,5-Prioritätsmission ④:<br>Schließe „Ep. 4: Geheimtraining“ %d-mal ab!|„13,5-Prioritätsmission ④“ wurde<br>den Spezialmissionen hinzugefügt!
+9820|13,5-Prioritätsmission ⑤: Schalte die Brillenkatze frei!<br>* Hinweise dazu, wie das geht, findest du im Spiel!|„13,5-Prioritätsmission ⑤“ wurde<br>den Spezialmissionen hinzugefügt!
+9821|13,5-Prioritätsmission ⑤:<br>Schließe „Ep. 5: Die Rückkehr des Erzrivalen“ %d-mal ab!
+9822|13,5-Prioritätsmission ⑥: Schalte die Bandkatze frei!<br>* Hinweise dazu, wie das geht, findest du im Spiel!|„13,5-Prioritätsmission ⑥“ wurde<br>den Spezialmissionen hinzugefügt!
+9823|13,5-Prioritätsmission ⑥:<br>Schließe „Ep. 6: Heraufziehende Dunkelheit“ %d-mal ab!
+9824|13,5-Prioritätsmission ⑥:<br>Schließe „Finale: Das letzte Aufgebot des Bösen“ %d-mal ab!
+9825|13,5-Geldscheffel-Mission: Schließe %d Ranger-Level auf<br>den Event-Karten „Ep. 1“ bis „Finale“ ab (%d/%d).
+9826|13,5-Geldscheffel-Mission: Schließe %d Ranger-Level auf<br>den Event-Karten „Ep. 1“ bis „Finale“ ab (%d/%d).
+9827|13,5-Geldscheffel-Mission: Schließe %d Ranger-Level auf<br>den Event-Karten „Ep. 1“ bis „Finale“ ab (%d/%d).
+9828|13,5-Geldscheffel-Mission: Schließe %d Ranger-Level auf<br>den Event-Karten „Ep. 1“ bis „Finale“ ab (%d/%d).
+9829|13,5-Geldscheffel-Mission: Schließe %d Ranger-Level auf<br>den Event-Karten „Ep. 1“ bis „Finale“ ab (%d/%d).
+9830|13,5-Geldscheffel-Mission: Schließe %d Ranger-Level auf<br>den Event-Karten „Ep. 1“ bis „Finale“ ab (%d/%d).
+9831|13,5-Geldscheffel-Mission: Schließe %d Ranger-Level auf<br>den Event-Karten „Ep. 1“ bis „Finale“ ab (%d/%d).
+9832|13,5-Geldscheffel-Mission: Schließe %d Ranger-Level auf<br>den Event-Karten „Ep. 1“ bis „Finale“ ab (%d/%d).
+9833|13,5-Geldscheffel-Mission: Schließe %d Ranger-Level auf<br>den Event-Karten „Ep. 1“ bis „Finale“ ab (%d/%d).
+9834|13,5-Geldscheffel-Mission: Schließe %d Ranger-Level auf<br>den Event-Karten „Ep. 1“ bis „Finale“ ab (%d/%d).
+9835|13,5-Geldscheffel-Mission: Schließe %d Ranger-Level auf<br>den Event-Karten „Ep. 1“ bis „Finale“ ab (%d/%d).
+9836|13,5-Geldscheffel-Mission: Schließe %d Ranger-Level auf<br>den Event-Karten „Ep. 1“ bis „Finale“ ab (%d/%d).
+9837|13,5-Geldscheffel-Mission: Schließe %d Ranger-Level auf<br>den Event-Karten „Ep. 1“ bis „Finale“ ab (%d/%d).
+9838|13,5-Geldscheffel-Mission: Schließe %d Ranger-Level auf<br>den Event-Karten „Ep. 1“ bis „Finale“ ab (%d/%d).
+9839|13,5-Geldscheffel-Mission: Schließe %d Ranger-Level auf<br>den Event-Karten „Ep. 1“ bis „Finale“ ab (%d/%d).
+9840|13,5-Geldscheffel-Mission: Schließe %d Ranger-Level auf<br>den Event-Karten „Ep. 1“ bis „Finale“ ab (%d/%d).
+9841|13,5-Geldscheffel-Mission: Schließe %d Ranger-Level auf<br>den Event-Karten „Ep. 1“ bis „Finale“ ab (%d/%d).
+9842|13,5-Geldscheffel-Mission: Schließe %d Ranger-Level auf<br>den Event-Karten „Ep. 1“ bis „Finale“ ab (%d/%d).
+9843|13,5-Geldscheffel-Mission: Schließe %d Ranger-Level auf<br>den Event-Karten „Ep. 1“ bis „Finale“ ab (%d/%d).
+9844|13,5-Geldscheffel-Finale: Schließe %d Ranger-Level auf<br>den Event-Karten „Ep. 1“ bis „Finale“ ab (%d/%d).
+9845|13,5-Prioritätsmission ①: Schließe „Turm der Versuchung“ %d-mal ab!<br>* Verf. nach Abschl. von Lv. 1 „Ep. 1: Helden der Gerechtigkeit!“
+9846|13,5-Geheimmissionen: Schließe alle Missionen<br>aus den 13,5-Prioritätsmissionen ① bis ③ ab!
+9847|13,5-Geheimmissionen: Schließe alle Missionen<br>aus den 13,5-Prioritätsmissionen ① bis ⑥ ab!

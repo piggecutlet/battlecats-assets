@@ -14,7 +14,7 @@ textID|テキスト内容
 13|Obtiens la capacité Critique.<br>Gagne des niveaux pour + de chances d’attaques critiques !
 14|Obtiens la capacité : Tueur de zombies.
 15|Obtiens la capacité : Brise-barrière.<br>Gagne des niveaux pour détruire plus de barrières !
-16|Obtiens la capacité : Argent bonus.
+16|Obtiens la capacité : Argent ↑.
 17|Obtiens la capacité : Vague offensive.<br>Gagne des niveaux pour envoyer plus de Vagues offensives !
 18|Obtiens la capacité : Résist. Affaiblissement.<br>Gagne des niveaux pour augmenter ta résistance !
 19|Obtiens la capacité : Résist. Immobilisation.<br>Gagne des niveaux pour augmenter ta résistance !
@@ -104,3 +104,4 @@ textID|テキスト内容
 103|Les PV de l’unité sont grandement accrus.<br>Gagne des niveaux pour les augmenter encore plus !
 104|La puissance d’attaque de l’unité est grandement accrue.<br>Gagne des niveaux pour l'augmenter encore plus !
 105|Améliore la capacité : Rechargement raccourci.<br>Gagne des niveaux pour accélérer le rechargement !
+106|Débloque la capacité de combo félin :<br>"%s"

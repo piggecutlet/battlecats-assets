@@ -14,7 +14,7 @@ textID|テキスト内容
 13|Ottieni l'abilità "Danni critici".<br>Sali di livello e aumenta la prob. di attacchi critici!
 14|Ottieni l'abilità "Ammazza zombi".
 15|Ottieni l'abilità "Sfondamento".<br>Sali di livello e aumenta la prob. di distruggere barriere!
-16|Ottieni l'abilità "Soldi extra".
+16|Ottieni l'abilità "Più soldi".
 17|Ottieni l'abilità "Attacco a ondata".<br>Sali di livello e aumenta la prob. di attacchi a ondata!
 18|Ottieni l'abilità "Resistente a indebolimento".<br>Sali di livello e aumenta la resistenza!
 19|Ottieni l'abilità "Resistente a immobilità".<br>Sali di livello e aumenta la resistenza!
@@ -104,3 +104,4 @@ textID|テキスト内容
 103|La salute dell'unità aumenterà notevolmente.<br>Sali di livello per aumentarla ancora di più!
 104|La potenza d'attacco dell'unità aumenterà notevolmente.<br>Sali di livello per aumentarla ancora di più!
 105|Potenzia l'abilità "Tempo di ricarica ridotto".<br>Sali di livello per ridurlo ulteriormente!
+106|Sblocca l'abilità combo feline:<br>"%s"

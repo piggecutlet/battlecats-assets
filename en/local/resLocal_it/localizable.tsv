@@ -1611,7 +1611,7 @@ picBook_getNewCharacter	<flash>Hai sbloccato "${charaName}"!</flash><br>e hai gu
 scheme_item_param_114	/nyankoranger_momo_charaget.html
 scheme_popup_114	<flash>Hai sbloccato l'Unità speciale "%@"!</flash>
 scheme_popup_114_option_get	Hai già ricevuto questa ricompensa.<br>Controlla il menu Potenzia.
-slot_SNS_007	Ho vinto %d Friskat alle Slot feline II!<br><br>#TheBattleCats #13YearsOfBattleCats #WildCatSlotsII
+slot_SNS_007	Ho vinto %d Friskat alle Slot feline II!<br><br>#TheBattleCats #13.5YearsOfBattleCats #WildCatSlotsII
 SpecialRuleExplanation015	【Grande Battaglia】<br>Gli ultra rari costano il doppio, ma<br>vengono schierati tre alla volta.
 SpecialRuleName015	Grande Battaglia
 talk_010_push	Gli esami dei Ranger Nyanko continuano!
@@ -1648,7 +1648,7 @@ mission_receive_item_money	<color=255,255,0>Ricompensa: ${itemName} ${itemNum}�
 slot_explanation	La formazione vittoriosa del livello 4<br>è stata salvata separatamente dalle altre formazioni.<br>Se hai già superato il livello 4,<br>puoi usare nuovamente quella formazione.
 SpecialRuleExplanation017	【Costo dimezzato: super rari】<br>Il costo di schieramento delle unità super rare<br>è stato dimezzato e vengono schierate due unità contemporaneamente.
 SpecialRuleName017	Costo dimez. : S.Rari
-SpecialRuleReset001	
+SpecialRuleReset001	<color=255,255,0>Fondi ripristinati!</color><br>I fondi che hai usato per schierare i personaggi<br>sono stati ripristinati.
 stageskip_message_10	Hai superato la Torre dorata ${stageName1}!<br>La prossima volta potrai ricominciare da <flash>${stageName2}</flash>!
 battle_tutorial_0	Accumula denaro per schierare le unità Gatto<br>e marciare verso la Base nemica per distruggerla!
 battle_tutorial_1	Tocca l'icona in alto a destra per accelerare la battaglia!<br>Tocca nuovamente per tornare alla velocità normale.
@@ -1734,3 +1734,219 @@ treasure_tutorial1	<flash>Un regalo dal Gatto:</flash><br>tutti i tesori inferio
 treasure_tutorial2	Raccogliendo il tesoro del Giappone<br>si attiverà l'effetto della bevanda energetica,<br>aumentando la produzione di denaro!
 treasure_tutorial3	Cerca di ottenere il tesoro dal Giappone!
 unlock_popup_message_161	<flash>Indicatore del tesoro sbloccato!</flash><br>Garantisce un tesoro superiore<br>quando l'indicatore è pieno!
+Invitefriends_message1	Gioca a The Battle Cats con il codice invito "%@"!\nOtterrai fantastiche ricompense man mano che fai progressi!\nScaricalo qui: [https://thebattlecats-en.go.link/f04pA]
+Invitefriends_message2	%d Giorno 
+Point_release_popup_002	
+PointReward03	
+PointReward04	
+PointRewardWeb05	
+PointRewardWeb06	
+PointRuleExplanation003	
+PointRuleExplanation004	
+PointRuleExplanation005	
+PointRuleExplanation006	
+PointRuleExplanation007	
+PointRuleHeadline004	
+PointRuleHeadline005	
+PointRuleHeadline006	
+PointRuleHeadline007	
+PointRuleHeadline008	
+PointRulePageHeadline002	
+potential_skill_name1000	Costo ridotto
+potential_skill_name1001	Effetto efficace +
+potential_skill_name1002	Danni enormi +
+potential_skill_name1003	Effetto forte +
+potential_skill_name1004	Effetto respinta +
+potential_skill_name1005	Effetto rallentamento +
+potential_skill_name1006	Effetto Immobilità +
+potential_skill_name1007	Effetto indebolimento +
+potential_skill_name1008	Berserker
+potential_skill_name1009	Doppio schieramento
+potential_skill_name1010	Danni incredibili
+potential_skill_name1011	Incredibilmente forte
+potential_skill_name1012	Costo ridotto
+potential_skill_name1013	Accelerazione recupero
+potential_skill_name73	Combo feline
+Roguelike_error1	
+Roguelike_error2	
+Roguelike_FirstFormation_popup1	
+Roguelike_FirstFormation_popup2	
+Roguelike_FirstFormation_popup3	
+Roguelike_slot_name1	
+Roguelike_slot_name2	
+Roguelike_StageSelectText_001	
+Roguelike_StageSelectText_002	
+Roguelike_TutorialText_001	
+Roguelike_TutorialText_002	
+Roguelike_TutorialText_003	
+Roguelike_TutorialText_004	
+Roguelike_TutorialText_005	
+Roguelike_TutorialText_006	
+Roguelike_TutorialText_007	
+RoguelikeBonusAllowDuplicates_false	
+RoguelikeBonusAllowDuplicates_true	
+RoguelikeBonusAnnotation_001	
+RoguelikeBonusAnnotation_002	
+RoguelikeBonusAnnotation_003	
+RoguelikeBonusAnnotation_004	
+RoguelikeBonusBuffExplanation_00000	
+RoguelikeBonusBuffExplanation_00001	
+RoguelikeBonusBuffExplanation_00100	
+RoguelikeBonusBuffExplanation_00200	
+RoguelikeBonusBuffExplanation_00300	
+RoguelikeBonusBuffExplanation_00400	
+RoguelikeBonusBuffExplanation_00500	
+RoguelikeBonusBuffExplanation_00600	
+RoguelikeBonusBuffExplanation_00700	
+RoguelikeBonusBuffExplanation_10000	
+RoguelikeBonusBuffExplanation_10001	
+RoguelikeBonusBuffExplanation_10002	
+RoguelikeBonusBuffExplanation_10003	
+RoguelikeBonusBuffExplanation_10004	
+RoguelikeBonusBuffExplanation_10005	
+RoguelikeBonusBuffExplanation_10100	
+RoguelikeBonusBuffExplanation_10101	
+RoguelikeBonusBuffExplanation_10102	
+RoguelikeBonusBuffExplanation_10103	
+RoguelikeBonusBuffExplanation_10104	
+RoguelikeBonusBuffExplanation_10105	
+RoguelikeBonusBuffExplanation_10200	
+RoguelikeBonusBuffExplanation_10201	
+RoguelikeBonusBuffExplanation_10202	
+RoguelikeBonusBuffExplanation_10203	
+RoguelikeBonusBuffExplanation_10204	
+RoguelikeBonusBuffExplanation_10205	
+RoguelikeBonusBuffExplanation_10300	
+RoguelikeBonusBuffExplanation_10301	
+RoguelikeBonusBuffExplanation_10302	
+RoguelikeBonusBuffExplanation_10303	
+RoguelikeBonusBuffExplanation_10304	
+RoguelikeBonusBuffExplanation_10305	
+RoguelikeBonusBuffExplanation_10400	
+RoguelikeBonusBuffExplanation_10401	
+RoguelikeBonusBuffExplanation_10402	
+RoguelikeBonusBuffExplanation_10403	
+RoguelikeBonusBuffExplanation_10404	
+RoguelikeBonusBuffExplanation_10405	
+RoguelikeBonusBuffExplanation_10500	
+RoguelikeBonusBuffExplanation_10501	
+RoguelikeBonusBuffExplanation_10502	
+RoguelikeBonusBuffExplanation_10503	
+RoguelikeBonusBuffExplanation_10504	
+RoguelikeBonusBuffExplanation_10505	
+RoguelikeBonusBuffExplanation_10600	
+RoguelikeBonusBuffExplanation_10601	
+RoguelikeBonusBuffExplanation_10602	
+RoguelikeBonusBuffExplanation_10603	
+RoguelikeBonusBuffExplanation_10604	
+RoguelikeBonusBuffExplanation_10605	
+RoguelikeBonusBuffExplanation_10700	
+RoguelikeBonusBuffExplanation_10701	
+RoguelikeBonusBuffExplanation_10702	
+RoguelikeBonusBuffExplanation_10703	
+RoguelikeBonusBuffExplanation_10704	
+RoguelikeBonusBuffExplanation_10705	
+RoguelikeBonusBuffExplanation_20000	
+RoguelikeBonusBuffExplanation_20001	
+RoguelikeBonusBuffExplanation_20002	
+RoguelikeBonusBuffExplanation_20100	
+RoguelikeBonusBuffExplanation_20101	
+RoguelikeBonusBuffExplanation_20102	
+RoguelikeBonusBuffExplanation_20200	
+RoguelikeBonusBuffExplanation_20201	
+RoguelikeBonusBuffExplanation_20202	
+RoguelikeBonusBuffExplanation_20300	
+RoguelikeBonusBuffExplanation_20301	
+RoguelikeBonusBuffExplanation_20302	
+RoguelikeBonusBuffExplanation_20400	
+RoguelikeBonusBuffExplanation_20401	
+RoguelikeBonusBuffExplanation_20402	
+RoguelikeBonusBuffExplanation_20500	
+RoguelikeBonusBuffExplanation_20501	
+RoguelikeBonusBuffExplanation_20502	
+RoguelikeBonusBuffExplanation_30000	
+RoguelikeBonusBuffExplanation_30001	
+RoguelikeBonusBuffExplanation_30002	
+RoguelikeBonusBuffExplanation_30003	
+RoguelikeBonusBuffExplanation_30004	
+RoguelikeBonusBuffExplanation_30005	
+RoguelikeBonusBuffExplanation_40000	
+RoguelikeBonusBuffExplanation_40001	
+RoguelikeBonusBuffExplanation_40002	
+RoguelikeBonusBuffExplanation_40003	
+RoguelikeBonusBuffExplanation_40004	
+RoguelikeBonusBuffExplanation_40005	
+RoguelikeBonusBuffExplanation_50000	
+RoguelikeBonusBuffExplanation_50001	
+RoguelikeBonusBuffExplanation_50002	
+RoguelikeBonusBuffExplanation_50003	
+RoguelikeBonusBuffExplanation_50004	
+RoguelikeBonusBuffExplanation_50005	
+RoguelikeBonusBuffExplanation_60000	
+RoguelikeBonusBuffExplanation_60001	
+RoguelikeBonusBuffExplanation_60002	
+RoguelikeBonusBuffExplanation_60003	
+RoguelikeBonusBuffExplanation_60004	
+RoguelikeBonusBuffExplanation_60005	
+RoguelikeBonusBuffName_000	
+RoguelikeBonusBuffName_001	
+RoguelikeBonusBuffName_002	
+RoguelikeBonusBuffName_003	
+RoguelikeBonusBuffName_004	
+RoguelikeBonusBuffName_005	
+RoguelikeBonusBuffName_006	
+RoguelikeBonusBuffName_007	
+RoguelikeBonusBuffName_100	
+RoguelikeBonusBuffName_101	
+RoguelikeBonusBuffName_102	
+RoguelikeBonusBuffName_103	
+RoguelikeBonusBuffName_104	
+RoguelikeBonusBuffName_105	
+RoguelikeBonusBuffName_106	
+RoguelikeBonusBuffName_107	
+RoguelikeBonusBuffName_200	
+RoguelikeBonusBuffName_201	
+RoguelikeBonusBuffName_202	
+RoguelikeBonusBuffName_203	
+RoguelikeBonusBuffName_204	
+RoguelikeBonusBuffName_205	
+RoguelikeBonusBuffName_300	
+RoguelikeBonusBuffName_400	
+RoguelikeBonusBuffName_500	
+RoguelikeBonusBuffName_600	
+RoguelikeBonusEffectAbility_1000	
+RoguelikeBonusEffectAbility_1001	
+RoguelikeBonusEffectAbility_1002	
+RoguelikeBonusEffectAbility_1003	
+RoguelikeBonusEffectAbility_1004	
+RoguelikeBonusEffectAbility_1005	
+RoguelikeBonusEffectAbility_1006	
+RoguelikeBonusEffectAbility_1007	
+RoguelikeBonusEffectAbility_1008	
+RoguelikeBonusEffectAbility_1009	
+RoguelikeBonusEffectAbility_1010	
+RoguelikeBonusEffectAbility_1011	
+RoguelikeBonusEffectAbility_1012	
+RoguelikeBonusEffectAbility_1013	
+RoguelikeBonusPopup_001	
+RoguelikeBonusPopup_002	
+RoguelikeBonusPopup_003	
+RoguelikeBonusPopup_004	
+RoguelikeBonusPopup_005	
+RoguelikeBonusPopup_006	
+RoguelikeBonusPopup_007	
+RoguelikeBonusPopup_008	
+RoguelikeBonusPopup_009	
+RoguelikeBonusTarget_Buff	
+RoguelikeBonusTarget_Chara	
+sending_error1	Connessione non riuscita.\nImpossibile connettersi alla rete.
+sending_error2	Connessione non riuscita.\nIl codice invito inserito non è valido.
+sending_error3	Connessione non riuscita.\nQuesto codice invito ha superato\nil suo limite di utilizzo.
+sending_error4	Connessione non riuscita.\nIl periodo di validità di questo codice è terminato.
+sending_error5	Connessione non riuscita.
+sending_error6	Connessione non riuscita.\nNon puoi inserire il tuo codice invito.
+sending_error7	Connessione non riuscita.\nIl relativo evento invito è terminato,\nquindi non puoi utilizzare questo codice.
+slot_SNS_008	
+SpecialRuleExplanation023	[Sincronia +1]<br>Il tempo di ricarica dello schieramento di tutte le unità alleate sarà lo stesso.<br>Inoltre, ogni schieramento invierà due unità in combattimento!
+SpecialRuleName023	Sincronia +1
+unlock_popup_message_162	<flash>Invia un amico sbloccato!</flash><br>*Accedi alle impostazioni<br>dal menu del titolo per scoprire di più!
