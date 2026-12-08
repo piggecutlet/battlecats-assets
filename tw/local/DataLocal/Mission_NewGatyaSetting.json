@@ -113,6 +113,36 @@
           "ItemID": 21
         }
       ]
+    },
+    "7": {
+      "Rarity": [
+        2
+      ],
+      "Series": [
+        13
+      ],
+      "Item": [
+        {
+          "Type": 2,
+          "ItemID": 157
+        },
+        {
+          "Type": 2,
+          "ItemID": 21
+        },
+        {
+          "Type": 2,
+          "ItemID": 20
+        },
+        {
+          "Type": 2,
+          "ItemID": 197
+        },
+        {
+          "Type": 2,
+          "ItemID": 105
+        }
+      ]
     }
   }
 }
