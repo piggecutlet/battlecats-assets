@@ -1229,6 +1229,7 @@ item_pack_name_89	プラチナチケット ダブル販売 1回目 購入
 item_pack_name_90	プラチナチケット ダブル販売 2回目 購入
 item_pack_name_91	コラボ記念パック 購入
 item_pack_name_92	限定キャラクター「パックマン」購入
+item_pack_name_93	限定キャラ「チョコボックスネコ」購入
 ScatCPU_info1	${itemName1}を<flash>${itemNum1}個</flash>使用して<br>戦闘スキップを開始しますか？<br>（本日のスキップ可能回数残り ${itemNum2}回）
 ScatCPU_info2	<flash>ニャンピュータ使い放題中はニャンピュータの消費なし！</flash><br>戦闘スキップを開始しますか？<br>（本日のスキップ可能回数残り ${itemNum}回）
 ScatCPU_XPdrop	<color=255,255,0>完全勝利!!</color><br>ステージクリア経験値<flash>ゲット！！</flash><br>「経験値 ${itemNum}」
@@ -1272,6 +1273,8 @@ SpecialRuleName020	100万使い切り
 SpecialRuleName021	超半額セット EX
 SpecialRuleName022	レア度選抜+1
 SpecialRuleName023	生産スピード統一+1
+SpecialRuleName024	超ハイスピード
+SpecialRuleName025	セット割引 激レア
 SpecialRuleExplanation000	【おこづかい制】<br>最初にお金をたくさんもらえます<br>ただし、時間経過や敵の撃破などで<br>所持金が増えることはありません
 SpecialRuleExplanation001	【生産スピード統一】<br>すべての味方キャラクターの<br>生産スピードが同じになり固定されます
 SpecialRuleExplanation002	【レア度代表戦】<br>各レア度ごとに1体ずつしか生産できません<br>編成は自由に行う事ができます
@@ -1295,6 +1298,8 @@ SpecialRuleExplanation019	【フィーバーラッシュ】<br>戦闘中に獲�
 SpecialRuleExplanation021	【超半額セット EX】<br>EXの生産コストが50％OFFになり<br>生産スピードが30％OFFになります<br>加えて、生産時の出現数が2体になります
 SpecialRuleExplanation022	【レア度選抜+1】<br>各レア度ごとに1体ずつしか編成できません<br>各キャラクター生産時の出撃数が2体になります
 SpecialRuleExplanation023	【生産スピード統一+1】<br>すべての味方キャラクターの<br>生産スピードが同じになり固定されます<br>加えて、生産時の出現数が2体になります
+SpecialRuleExplanation024	【超ハイスピード】<br>すべての味方キャラクターの移動速度が上昇し<br>生産コストと生産時間が半減されます
+SpecialRuleExplanation025	【セット割引 激レア】<br>激レアのコストが50%増加しますが<br>激レアキャラクター生産時の出現数が3体になります
 BonusNameLabel000	攻撃力ダウン
 BonusNameLabel001	ふっとばす
 BonusNameLabel002	めっぽう強い（攻）

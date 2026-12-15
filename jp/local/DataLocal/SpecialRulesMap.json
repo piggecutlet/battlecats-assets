@@ -781,6 +781,65 @@
           ]
         }
       }
+    },
+    "36030": {
+      "ContentsType": 0,
+      "RuleNameLabel": "SpecialRuleName024",
+      "RuleExplanationLabel": "SpecialRuleExplanation024",
+      "RuleType": {
+        "5": {
+          "Parameters": [
+            50,
+            50,
+            50,
+            50,
+            50,
+            50
+          ]
+        },
+        "6": {
+          "Parameters": [
+            50,
+            50,
+            50,
+            50,
+            50,
+            50
+          ]
+        },
+        "10": {
+          "Parameters": [
+            2,
+            200,
+            2,
+            200
+          ]
+        }
+      }
+    },
+    "36031": {
+      "ContentsType": 0,
+      "RuleNameLabel": "SpecialRuleName025",
+      "RuleExplanationLabel": "SpecialRuleExplanation025",
+      "RuleType": {
+        "5": {
+          "Parameters": [
+            100,
+            100,
+            100,
+            150,
+            100,
+            100
+          ]
+        },
+        "8": {
+          "Parameters": [
+            8,
+            2,
+            60
+          ]
+        }
+      }
     }
   }
 }

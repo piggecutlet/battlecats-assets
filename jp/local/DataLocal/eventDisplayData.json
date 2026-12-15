@@ -1060,7 +1060,9 @@
       "FusumaImgIMGCUT": "img009_Event00.imgcut",
       "NekoBageImg": "S_285"
     },
-    "24041": {
+    "1443": {
+      "eventWeight": 1,
+      "priority": 1,
       "FusumaOpenOffsetX": 0,
       "FusumaOpenOffsetY": 458,
       "FusumaImgPNG": "img009_A_041.png",
@@ -1921,6 +1923,48 @@
       "FusumaOpenOffsetY": 458,
       "SelectStageImg": "PR_001",
       "SelectStageImgReverse": 1
+    },
+    "1440": {
+      "eventWeight": 1,
+      "priority": 1,
+      "FusumaSE": [
+        -1
+      ],
+      "FusumaOpenOffsetX": 0,
+      "FusumaOpenOffsetY": 458,
+      "BannerImgPNG": "event_bnr_S_440.png",
+      "BannerImgIMGCUT": "event_bnr00.imgcut",
+      "PercentBanner": 50,
+      "TitleImgBG": "_",
+      "TitleImgLogo": "_"
+    },
+    "1441": {
+      "eventWeight": 1,
+      "priority": 1,
+      "FusumaSE": [
+        -1
+      ],
+      "FusumaOpenOffsetX": 0,
+      "FusumaOpenOffsetY": 458,
+      "BannerImgPNG": "event_bnr_S_441.png",
+      "BannerImgIMGCUT": "event_bnr00.imgcut",
+      "PercentBanner": 50,
+      "TitleImgBG": "_",
+      "TitleImgLogo": "_"
+    },
+    "1442": {
+      "eventWeight": 1,
+      "priority": 1,
+      "FusumaSE": [
+        -1
+      ],
+      "FusumaOpenOffsetX": 0,
+      "FusumaOpenOffsetY": 458,
+      "BannerImgPNG": "event_bnr_S_442.png",
+      "BannerImgIMGCUT": "event_bnr00.imgcut",
+      "PercentBanner": 50,
+      "TitleImgBG": "_",
+      "TitleImgLogo": "_"
     }
   }
 }
